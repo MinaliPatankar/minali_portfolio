@@ -43,9 +43,11 @@ const Experience = () => {
           iconStyle={{ background: '#282C33', color: 'white' }}
           icon={<FontAwesomeIcon icon={faCubes} />}
         >
-          <h3 className="vertical-timeline-element-title text-[#B98ACDce]">3D Modeling and Texturing Artist</h3>
-          <h4 className="vertical-timeline-element-subtitle text-[#B98ACDce]">Mushroom World Group, Bhopal</h4>
-          <ul className='list-disc text-[#ABB2BF]'>
+          
+          <h2 className="vertical-timeline-element-title text-[#B98ACDce]" style={{ color: "#B98ACDce" }}> Mushroom World Group, Bhopal</h2>
+          <h1 className="vertical-timeline-element-subtitle text-[#B98ACDce]" style={{ color: "#B98ACDce" }}>3D Modeling and Texturing Artist</h1>
+          <br/>
+          <ul className='list-disc text-[#ABB2BF]' style={{ fontSize: '13px' }}>
             <li>Edited and enhanced video projects using Adobe Premiere Pro, After Effects, and Final Cut Pro, focusing on seamless transitions, special effects, and dynamic visual storytelling.</li>
             <li>Designed and textured realistic 3D product models using tools like Autodesk Maya, Substance Painter, ZBrush, and Blender, ensuring high detail and visual appeal.</li>
             <li>Conducted regular trend analysis of viral and high-performing video content on platforms like YouTube, Instagram, and TikTok.</li>
@@ -61,9 +63,10 @@ const Experience = () => {
           iconStyle={{ background: '#282C33', color: 'white' }}
           icon={<FontAwesomeIcon icon={faCube} />}
         >
-          <h3 className="vertical-timeline-element-title  text-[#B98ACDce]">3D Modeling and Texturing Artist</h3>
-          <h4 className="vertical-timeline-element-subtitle  text-[#B98ACDce]">Techokarft Production, Pune</h4>
-          <ul className='list-disc text-[#ABB2BF]'>
+          <h2 className="text-[#B98ACDce]" style={{color:"#B98ACDce"}}>Techokarft Production, Pune</h2>
+          <h1 className="text-[#B98ACDce]">3D Modeling and Texturing Artist</h1>
+          <br/>
+          <ul className='list-disc text-[#ABB2BF]' style={{ fontSize: '13px' }}>
             <li>Techokraft is a growing IT outsourcing company known for offering a range of customized web and animation solutions like website design, web development, 2D/3D Animation, E learning solutions and web marketing services aimed at supporting business locally as well as globally.</li>
             <li>We deliver technology solutions that help clients to increase the effectiveness of their IT initiatives.</li>
             <li>Worked on daily tasks and projects in Maya ,Blender ,Substence Painter softwares.</li>
@@ -80,9 +83,11 @@ const Experience = () => {
           iconStyle={{ background: '#282C33', color: 'white' }}
           icon={<FontAwesomeIcon icon={faPalette} />}
         >
-          <h3 className="vertical-timeline-element-title text-[#B98ACDce]">Motion Graphics Video Editor</h3>
-          <h4 className="vertical-timeline-element-subtitle text-[#B98ACDce]">SKY TV(27X4 SATELLITE HINDI NEWS CHANNEL), Bhopal</h4>
-          <ul className='list-disc text-[#ABB2BF]'>
+          <h2 className="vertical-timeline-element-subtitle text-[#B98ACDce]" style={{color:"#B98ACDce"}}>SKY TV(27X4 SATELLITE HINDI NEWS CHANNEL), Bhopal</h2>
+          <h1 className="vertical-timeline-element-title text-[#B98ACDce]">Motion Graphics Video Editor</h1>
+          
+          <br/>
+          <ul className='list-disc text-[#ABB2BF]' style={{ fontSize: '13px' }}>
             <li>Worked directly with the newsroom team to edit and update live news descriptions, ensuring accurate and timely visual storytelling.</li>
             <li>Designed the logo to reflect the channel’s bold identity and national tone, optimized for use in broadcast intros, promos, and digital platforms.</li>
             <li>Worked across a wide range of video templates, customizing motion graphics, transitions, and effects to deliver high-quality, polished video results for broadcast and digital use.</li>
@@ -97,9 +102,11 @@ const Experience = () => {
           iconStyle={{ background: '#282C33', color: 'white' }}
           icon={<FontAwesomeIcon icon={faFilm} />}
         >
-          <h3 className="vertical-timeline-element-title  text-[#B98ACDce]">Senior Motion Graphics Video Editor</h3>
-          <h4 className="vertical-timeline-element-subtitle  text-[#B98ACDce]">M.P BOARD SECONDARY EDUCATION, BHOPAL</h4>
-          <ul className='list-disc text-[#ABB2BF]'>
+          <h2 className="vertical-timeline-element-subtitle  text-[#B98ACDce]" style={{color:"#B98ACDce"}}>M.P BOARD SECONDARY EDUCATION, BHOPAL</h2>
+          <h1 className="vertical-timeline-element-title  text-[#B98ACDce]">Senior Motion Graphics Video Editor</h1>
+          
+          <br/>
+          <ul className='list-disc text-[#ABB2BF]' style={{ fontSize: '13px' }}>
             <li>Produced and edited video content that was broadcast on DD National (Doordarshan), maintaining high technical and creative standards for national television.</li>
             <li>Edited video content by adding relevant graphics, images, and visual elements to enhance storytelling and viewer engagement.</li>
             <li>Researched and sourced relevant learning materials to support lesson objectives and enhance student engagement.</li>

@@ -23,9 +23,13 @@
     "framer-motion": "^11.2.12",
     "i": "^0.3.7",
     "npm": "^10.8.1",
+    "plyr": "^3.8.3",
+    "plyr-react": "^6.0.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
+    "react-player": "^3.4.0",
     "react-router-dom": "^6.24.0",
+    "react-simple-typewriter": "^5.0.1",
     "react-tilt": "^1.0.2",
     "react-vertical-timeline-component": "^3.6.0",
     "three": "^0.172.0"

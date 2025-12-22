@@ -1,7 +1,6 @@
 import React from 'react'
 import { SectionWrapper } from '../../hoc'
 import { motion } from 'framer-motion'
-import { Tilt } from 'react-tilt';
 
 import '@google/model-viewer';
 
@@ -52,38 +51,37 @@ const fadeIn = (direction, type, delay, duration) => {
 const Projects = () => {
   return (
     <div id='projects'>
-      <motion.div variants={textVariant()}>
+      <div>
         <p className='lg:text-[30px] sm:text-[26px] min-[380px]:20px text-[16px] text-[#ABB2BF] ubuntu m-0'>MY WORK</p>
-        <h2 className='lg:text-[80px] sm:text-[60px] min-[380px]:50px text-[40px] text-white ubuntu m-0'>Portfolio Models</h2>
-      </motion.div>
-      <motion.p variants={fadeIn("", "", 0.1, 1)}
+        <h2 className='lg:text-[80px] sm:text-[60px] min-[380px]:50px text-[40px] text-white ubuntu m-0'>Portfolio</h2>
+      </div>
+      <div variants={fadeIn("", "", 0.1, 1)}
         className='poppins text-[17px] text-[#ABB2BF] mt-3 leading-[30px]'>
-        Following are the models I’ve created, showcasing a range of skills from hard-surface modeling to texturing and rendering. My workflow includes tools like Autodesk Maya, Substance Painter, ZBrush, Blender, Mudbox, and Photoshop, allowing me to bring any concept to life — from idea to final render. 
-      </motion.p>
-      <div className='flex flex-wrap gap-7 mt-20'>
-        <Tilt className='sm:w-[560px] w-full'>
-          <motion.div variants={fadeIn("up", "spring", 0, 0.75)}
-            className='pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black' >
-            <div className='p-5 w-full bg-[#ABB2BF] rounded-2xl'>
-              <div className='img-container relative w-full h-[320px] '>
-             
-              <model-viewer 
-                  src='https://minalipatankar.github.io/3d-models/sofa1.glb'
-                  alt='project_image' 
-                  camera-controls 
-                  camera-orbit="0deg 75deg" 
-                  style={{ width:'520px',height:'320px'}}
-                  >
-                </model-viewer>
-              </div>
+        Following are the models I’ve created, highlighting my expertise in hard-surface modeling, texturing, rendering, and video editing for visual storytelling. I work with tools like Autodesk Maya, Substance Painter, ZBrush, Blender, Mudbox, and Photoshop, combined with advanced video-editing workflows, to transform ideas into compelling visuals — from concept and 3D creation to final edits and cinematic renders.
+      </div>
+      <div>
+        <h2 className='lg:text-[50px] sm:text-[60px] min-[380px]:50px text-[40px] text-center text-[#B98ACDce] ubuntu m-0'>3D Models</h2>
+      </div>
+      <div className='flex flex-wrap gap-7 mt-10'>
+        <div className="sm:w-[560px] w-full pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black">
+          <div className="p-5 w-full bg-[#ABB2BF] rounded-2xl">
+            <div className="img-container relative w-full h-[320px] flex items-center justify-center">
+              
+              <model-viewer
+                src="https://minalipatankar.github.io/3d-models/sofa1.glb"
+                alt="project_image"
+                camera-controls
+                camera-orbit="0deg 75deg"
+                style={{ width: "100%", height: "320px" }}
+              />
+
             </div>
-          </motion.div>
-        </Tilt>
-        <Tilt className='sm:w-[560px] w-full'>
-          <motion.div variants={fadeIn("up", "spring", 0, 0.75)}
-            className='pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black' >
-            <div className='p-5 w-full bg-[#ABB2BF] rounded-2xl'>
-              <div className='img-container relative w-full h-[320px]'>
+          </div>
+        </div>
+
+        <div className="sm:w-[560px] w-full pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black">
+          <div className="p-5 w-full bg-[#ABB2BF] rounded-2xl">
+            <div className="img-container relative w-full h-[320px] flex items-center justify-center">
               <model-viewer 
                   src='https://minalipatankar.github.io/3d-models/tvshell.glb'
                   alt='project_image' 
@@ -94,13 +92,11 @@ const Projects = () => {
                 </model-viewer>
               </div>
             </div>
-          </motion.div>
-        </Tilt>
-        <Tilt className='sm:w-[560px] w-full'>
-          <motion.div variants={fadeIn("up", "spring", 0, 0.75)}
-            className='pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black' >
-            <div className='p-5 w-full bg-[#ABB2BF] rounded-2xl'>
-              <div className='img-container relative w-full h-[320px]'>
+          </div>
+       
+        <div className="sm:w-[560px] w-full pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black">
+          <div className="p-5 w-full bg-[#ABB2BF] rounded-2xl">
+            <div className="img-container relative w-full h-[320px] flex items-center justify-center">
               <model-viewer 
                   src='https://minalipatankar.github.io/3d-models/chair1.glb'
                   alt='project_image' 
@@ -111,14 +107,12 @@ const Projects = () => {
                 </model-viewer>
               </div>
             </div>
-          </motion.div>
-        </Tilt>
+        </div>
 
-        <Tilt className='sm:w-[560px] w-full'>
-          <motion.div variants={fadeIn("up", "spring", 0, 0.75)}
-            className='pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black' >
-            <div className='p-5 w-full bg-[#ABB2BF] rounded-2xl'>
-              <div className='img-container relative w-full h-[320px]'>
+        
+        <div className="sm:w-[560px] w-full pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black">
+          <div className="p-5 w-full bg-[#ABB2BF] rounded-2xl">
+            <div className="img-container relative w-full h-[320px] flex items-center justify-center">
               <model-viewer 
                   src='https://minalipatankar.github.io/3d-models/sofa2.glb'
                   alt='project_image' 
@@ -129,14 +123,11 @@ const Projects = () => {
                 </model-viewer>
               </div>
             </div>
-          </motion.div>
-        </Tilt>
+        </div>
 
-        <Tilt className='sm:w-[560px] w-full'>
-          <motion.div variants={fadeIn("up", "spring", 0, 0.75)}
-            className='pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black' >
-            <div className='p-5 w-full bg-[#ABB2BF] rounded-2xl'>
-              <div className='img-container relative w-full h-[320px] '>
+        <div className="sm:w-[560px] w-full pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black">
+          <div className="p-5 w-full bg-[#ABB2BF] rounded-2xl">
+            <div className="img-container relative w-full h-[320px] flex items-center justify-center">
              
               <model-viewer 
                   src='https://minalipatankar.github.io/3d-models/almirah.glb'
@@ -148,13 +139,11 @@ const Projects = () => {
                 </model-viewer>
               </div>
             </div>
-          </motion.div>
-        </Tilt>
-        <Tilt className='sm:w-[560px] w-full'>
-          <motion.div variants={fadeIn("up", "spring", 0, 0.75)}
-            className='pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black' >
-            <div className='p-5 w-full bg-[#ABB2BF] rounded-2xl'>
-              <div className='img-container relative w-full h-[320px]'>
+        </div>
+
+         <div className="sm:w-[560px] w-full pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black">
+          <div className="p-5 w-full bg-[#ABB2BF] rounded-2xl">
+            <div className="img-container relative w-full h-[320px] flex items-center justify-center">
               <model-viewer 
                   src='https://minalipatankar.github.io/3d-models/chair2.glb'
                   alt='project_image' 
@@ -165,13 +154,11 @@ const Projects = () => {
                 </model-viewer>
               </div>
             </div>
-          </motion.div>
-        </Tilt>
-        <Tilt className='sm:w-[560px] w-full'>
-          <motion.div variants={fadeIn("up", "spring", 0, 0.75)}
-            className='pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black' >
-            <div className='p-5 w-full bg-[#ABB2BF] rounded-2xl'>
-              <div className='img-container relative w-full h-[320px]'>
+        </div>
+
+         <div className="sm:w-[560px] w-full pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black">
+          <div className="p-5 w-full bg-[#ABB2BF] rounded-2xl">
+            <div className="img-container relative w-full h-[320px] flex items-center justify-center">
               <model-viewer 
                   src='https://minalipatankar.github.io/3d-models/bed.glb'
                   alt='project_image' 
@@ -182,14 +169,11 @@ const Projects = () => {
                 </model-viewer>
               </div>
             </div>
-          </motion.div>
-        </Tilt>
+          </div>
 
-        <Tilt className='sm:w-[560px] w-full'>
-          <motion.div variants={fadeIn("up", "spring", 0, 0.75)}
-            className='pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black' >
-            <div className='p-5 w-full bg-[#ABB2BF] rounded-2xl'>
-              <div className='img-container relative w-full h-[320px]'>
+         <div className="sm:w-[560px] w-full pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black">
+          <div className="p-5 w-full bg-[#ABB2BF] rounded-2xl">
+            <div className="img-container relative w-full h-[320px] flex items-center justify-center">
               <model-viewer 
                   src='https://minalipatankar.github.io/3d-models/rug.glb'
                   alt='project_image' 
@@ -200,10 +184,129 @@ const Projects = () => {
                 </model-viewer>
               </div>
             </div>
-          </motion.div>
-        </Tilt>
+          </div>
+        
        
       </div>
+
+      <div >
+        <div className='mt-12'>
+          <h2 className='lg:text-[50px] sm:text-[60px] min-[380px]:50px text-[40px] text-center text-[#B98ACDce] ubuntu m-0'>Video Editing</h2>
+        </div>
+
+        <div className='flex flex-wrap gap-24 mt-10'>
+          <div className="sm:w-[320px] w-full pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black">
+          <div className="p-5 w-full bg-[#ABB2BF] rounded-2xl">
+            <div className="img-container relative w-full h-[500px] flex items-center justify-center">
+              <video
+                  src="https://ik.imagekit.io/wsxq44qpj/weight_loss.mp4?updatedAt=1766384825709"
+                  className="w-full h-full rounded-xl object-contain"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+
+                  onMouseEnter={(e) => (e.currentTarget.controls = true)}
+                  onMouseLeave={(e) => (e.currentTarget.controls = false)}
+                />
+              </div>
+            </div>
+          </div>
+          <div className="sm:w-[320px] w-full pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black">
+          <div className="p-5 w-full bg-[#ABB2BF] rounded-2xl">
+            <div className="img-container relative w-full h-[500px] flex items-center justify-center">
+              <video
+                  src="https://ik.imagekit.io/wsxq44qpj/shilajit.mp4?tr=orig"
+                  className="w-full h-full rounded-xl object-contain"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+
+                  onMouseEnter={(e) => (e.currentTarget.controls = true)}
+                  onMouseLeave={(e) => (e.currentTarget.controls = false)}
+                />
+              </div>
+            </div>
+          </div>
+          <div className="sm:w-[320px] w-full pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black">
+          <div className="p-5 w-full bg-[#ABB2BF] rounded-2xl">
+            <div className="img-container relative w-full h-[500px] flex items-center justify-center">
+              <video
+                  src="https://ik.imagekit.io/wsxq44qpj/meethi_goli.mp4"
+                  className="w-full h-full rounded-xl object-contain"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+
+                  onMouseEnter={(e) => (e.currentTarget.controls = true)}
+                  onMouseLeave={(e) => (e.currentTarget.controls = false)}
+                />
+              </div>
+            </div>
+          </div>
+          <div className="sm:w-[320px] w-full pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black">
+          <div className="p-5 w-full bg-[#ABB2BF] rounded-2xl">
+            <div className="img-container relative w-full h-[500px] flex items-center justify-center">
+              <video
+                  src="https://ik.imagekit.io/wsxq44qpj/sahi_bola.mp4?updatedAt=1766385508920"
+                  className="w-full h-full rounded-xl object-contain"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+
+                  onMouseEnter={(e) => (e.currentTarget.controls = true)}
+                  onMouseLeave={(e) => (e.currentTarget.controls = false)}
+                />
+              </div>
+            </div>
+          </div>
+
+           <div className="sm:w-[320px] w-full pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black">
+          <div className="p-5 w-full bg-[#ABB2BF] rounded-2xl">
+            <div className="img-container relative w-full h-[500px] flex items-center justify-center">
+              <video
+                  src="https://ik.imagekit.io/wsxq44qpj/urinary.mp4"
+                  className="w-full h-full rounded-xl object-contain"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+
+                  onMouseEnter={(e) => (e.currentTarget.controls = true)}
+                  onMouseLeave={(e) => (e.currentTarget.controls = false)}
+                />
+              </div>
+            </div>
+          </div>
+
+           <div className="sm:w-[320px] w-full pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black">
+          <div className="p-5 w-full bg-[#ABB2BF] rounded-2xl">
+            <div className="img-container relative w-full h-[500px] flex items-center justify-center">
+              <video
+                  src="https://ik.imagekit.io/wsxq44qpj/anxiety.mp4"
+                  className="w-full h-full rounded-xl object-contain"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+
+                  onMouseEnter={(e) => (e.currentTarget.controls = true)}
+                  onMouseLeave={(e) => (e.currentTarget.controls = false)}
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+         
+      </div>
+      
+
+
+
+
     </div >
   )
 }
