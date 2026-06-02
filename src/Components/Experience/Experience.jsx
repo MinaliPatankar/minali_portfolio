@@ -35,11 +35,28 @@ const Experience = () => {
         <h2 className='lg:text-[80px] sm:text-[60px] min-[380px]:50px text-[40px] text-white ubuntu m-0'>Work Experience</h2>
       </motion.div>
       <VerticalTimeline>
+         <VerticalTimelineElement
+          className="vertical-timeline-element--work poppins "
+          contentStyle={{ background: 'black', color: '#fff' }}
+          contentArrowStyle={{ borderRight: '7px solid  black' }}
+          date="February, 2026 - Present"
+          iconStyle={{ background: '#282C33', color: 'white' }}
+          icon={<FontAwesomeIcon icon={faCubes} />}
+        >
+          
+          <h2 className="vertical-timeline-element-title text-[#B98ACDce]" style={{ color: "#B98ACDce" }}> Pixelgate Technologies, Delhi</h2>
+          <h1 className="vertical-timeline-element-subtitle text-[#B98ACDce]" style={{ color: "#B98ACDce" }}>Video Editor</h1>
+          <br/>
+          <ul className='list-disc text-[#ABB2BF]' style={{ fontSize: '13px' }}>
+            <li>Created high-quality AI-generated videos for brands such as Purenyx, Cloud 9, Nyne, and Cove E80 Ear Cleaner, developing complete scenes from scripts including avatars, environments, and visual storytelling using tools like HeyGen, Higgsfield, and Flow.</li>
+            <li>Produced and edited end-to-end video content by generating AI-based human avatars, syncing scripted dialogues, and refining final outputs using VEED.io and Adobe Premiere Pro to deliver engaging brand-focused videos.</li>
+          </ul>
+        </VerticalTimelineElement>
         <VerticalTimelineElement
           className="vertical-timeline-element--work poppins "
           contentStyle={{ background: 'black', color: '#fff' }}
           contentArrowStyle={{ borderRight: '7px solid  black' }}
-          date="January, 2025 - present"
+          date="January, 2025 - February, 2026"
           iconStyle={{ background: '#282C33', color: 'white' }}
           icon={<FontAwesomeIcon icon={faCubes} />}
         >
@@ -48,11 +65,11 @@ const Experience = () => {
           <h1 className="vertical-timeline-element-subtitle text-[#B98ACDce]" style={{ color: "#B98ACDce" }}>3D Modeling and Texturing Artist</h1>
           <br/>
           <ul className='list-disc text-[#ABB2BF]' style={{ fontSize: '13px' }}>
-            <li>Edited and enhanced video projects using Adobe Premiere Pro, After Effects, and Final Cut Pro, focusing on seamless transitions, special effects, and dynamic visual storytelling.</li>
-            <li>Designed and textured realistic 3D product models using tools like Autodesk Maya, Substance Painter, ZBrush, and Blender, ensuring high detail and visual appeal.</li>
-            <li>Conducted regular trend analysis of viral and high-performing video content on platforms like YouTube, Instagram, and TikTok.</li>
-            <li>Created high-quality product visuals and animations to support digital marketing campaigns, enhancing brand visibility and engagement.</li>
-            <li>Produced photorealistic 3D visuals and motion graphics for product showcases used in digital ads and social media promotions.</li>
+            <li>Designed and textured 3D product models for MeethiGolee (a wellness supplement) and Algae Tree (India&apos;s first Algae Tree).</li>
+            <li>Created high-quality product visuals and animations for digital marketing campaigns across brands including Dt. Pooman Sagar, Savi Wine, and MushroomEX.</li>
+            <li>Developed video advertisements using motion graphics and product renderings to support product launches.</li>
+            <li>Worked closely with the internal team to ensure creative direction aligned with brand goals and aesthetics.</li>
+            <li>Contributed to visual storytelling and packaging concepts to enhance consumer engagement.</li>
           </ul>
         </VerticalTimelineElement>
         <VerticalTimelineElement
@@ -67,12 +84,10 @@ const Experience = () => {
           <h1 className="text-[#B98ACDce]">3D Modeling and Texturing Artist</h1>
           <br/>
           <ul className='list-disc text-[#ABB2BF]' style={{ fontSize: '13px' }}>
-            <li>Techokraft is a growing IT outsourcing company known for offering a range of customized web and animation solutions like website design, web development, 2D/3D Animation, E learning solutions and web marketing services aimed at supporting business locally as well as globally.</li>
-            <li>We deliver technology solutions that help clients to increase the effectiveness of their IT initiatives.</li>
-            <li>Worked on daily tasks and projects in Maya ,Blender ,Substence Painter softwares.</li>
-            <li>Attended project based on hard surface modeling and Texturing.</li>
-            <li>Worked For Safat Homes , Enersys , Hassyan power plant and many more other projects.</li>
-            <li>Worked on project based on 3D realistic background.</li>
+            <li>Worked on daily tasks and projects in Maya, Blender, and Substance Painter software.</li>
+            <li>Attended projects focused on hard-surface modeling and texturing.</li>
+            <li>Worked for international clients including Safat Homes, Enersys, Hassyan Power Plant, and many other projects.</li>
+            <li>Worked on projects focused on realistic 3D backgrounds.</li>
           </ul>
         </VerticalTimelineElement>
         <VerticalTimelineElement

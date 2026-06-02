@@ -160,7 +160,7 @@ const Projects = () => {
           <div className="p-5 w-full bg-[#ABB2BF] rounded-2xl">
             <div className="img-container relative w-full h-[320px] flex items-center justify-center">
               <model-viewer 
-                  src='https://minalipatankar.github.io/3d-models/bed.glb'
+                  src='https://minalipatankar.github.io/3d-models/90038450.glb'
                   alt='project_image' 
                   camera-controls 
                   camera-orbit="180deg 75deg" 
