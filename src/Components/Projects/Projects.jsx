@@ -302,7 +302,121 @@ const Projects = () => {
         </div>
          
       </div>
-      
+
+     
+      <div >
+        <div className='mt-12'>
+          <h2 className='lg:text-[50px] sm:text-[60px] min-[380px]:50px text-[40px] text-center text-[#B98ACDce] ubuntu m-0'>AI Videos</h2>
+        </div>
+
+        <div className='flex flex-wrap gap-24 mt-10'>
+          <div className="sm:w-[320px] w-full pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black">
+          <div className="p-5 w-full bg-[#ABB2BF] rounded-2xl">
+            <div className="img-container relative w-full h-[500px] flex items-center justify-center">
+              <video
+                  src="https://ik.imagekit.io/wsxq44qpj/Home-Essentials-Video%2014_V1.mp4?updatedAt=1783919387855"
+                  className="w-full h-full rounded-xl object-contain"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+
+                  onMouseEnter={(e) => (e.currentTarget.controls = true)}
+                  onMouseLeave={(e) => (e.currentTarget.controls = false)}
+                />
+              </div>
+            </div>
+          </div>
+          <div className="sm:w-[320px] w-full pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black">
+          <div className="p-5 w-full bg-[#ABB2BF] rounded-2xl">
+            <div className="img-container relative w-full h-[500px] flex items-center justify-center">
+              <video
+                  src="https://ik.imagekit.io/wsxq44qpj/DSA-JA-3.mp4"
+                  className="w-full h-full rounded-xl object-contain"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+
+                  onMouseEnter={(e) => (e.currentTarget.controls = true)}
+                  onMouseLeave={(e) => (e.currentTarget.controls = false)}
+                />
+              </div>
+            </div>
+          </div>
+          <div className="sm:w-[320px] w-full pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black">
+          <div className="p-5 w-full bg-[#ABB2BF] rounded-2xl">
+            <div className="img-container relative w-full h-[500px] flex items-center justify-center">
+              <video
+                  src="https://ik.imagekit.io/wsxq44qpj/JAV-IP-5-A.mp4"
+                  className="w-full h-full rounded-xl object-contain"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+
+                  onMouseEnter={(e) => (e.currentTarget.controls = true)}
+                  onMouseLeave={(e) => (e.currentTarget.controls = false)}
+                />
+              </div>
+            </div>
+          </div>
+          <div className="sm:w-[320px] w-full pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black">
+          <div className="p-5 w-full bg-[#ABB2BF] rounded-2xl">
+            <div className="img-container relative w-full h-[500px] flex items-center justify-center">
+              <video
+                  src="https://ik.imagekit.io/wsxq44qpj/CP-SCRIPT-206-4.mp4?updatedAt=1783919403395"
+                  className="w-full h-full rounded-xl object-contain"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+
+                  onMouseEnter={(e) => (e.currentTarget.controls = true)}
+                  onMouseLeave={(e) => (e.currentTarget.controls = false)}
+                />
+              </div>
+            </div>
+          </div>
+
+           <div className="sm:w-[320px] w-full pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black">
+          <div className="p-5 w-full bg-[#ABB2BF] rounded-2xl">
+            <div className="img-container relative w-full h-[500px] flex items-center justify-center">
+              <video
+                  src="https://ik.imagekit.io/wsxq44qpj/CP-SCRIPT-206-5.mp4"
+                  className="w-full h-full rounded-xl object-contain"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+
+                  onMouseEnter={(e) => (e.currentTarget.controls = true)}
+                  onMouseLeave={(e) => (e.currentTarget.controls = false)}
+                />
+              </div>
+            </div>
+          </div>
+
+           <div className="sm:w-[320px] w-full pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black">
+          <div className="p-5 w-full bg-[#ABB2BF] rounded-2xl">
+            <div className="img-container relative w-full h-[500px] flex items-center justify-center">
+              <video
+                  src="https://ik.imagekit.io/wsxq44qpj/PN-MG-C-5.mp4?updatedAt=1783919392819"
+                  className="w-full h-full rounded-xl object-contain"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+
+                  onMouseEnter={(e) => (e.currentTarget.controls = true)}
+                  onMouseLeave={(e) => (e.currentTarget.controls = false)}
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+         
+      </div>
 
 
 
