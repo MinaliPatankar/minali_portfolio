@@ -41,7 +41,7 @@ const Hero = () => {
             </div>
           <div className="md:flex w-96  mt-8 hidden summary">
             <div className="w-1/2 first flex items-center gap-2">
-              <span className='text-6xl'>3</span>
+              <span className='text-6xl'>4</span>
               <p className='text-s leading-4 text-[#ABB2BF]'>Years of experience as 3D Modeling and Texturing Artist</p>
             </div>
             <div className="w-1/2 second ml-4 flex items-center gap-2">
@@ -51,7 +51,7 @@ const Hero = () => {
           </div>
           <div className="md:flex w-96 mt-8 hidden summary">
             <div className="w-1/2 first flex items-center gap-2">
-              <span className='text-6xl'>2</span>
+              <span className='text-6xl'>3</span>
               <p className='text-s leading-4 text-[#ABB2BF]'>Years of experience as Motion Graphics Video Editor</p>
             </div>
             <div className="w-1/2 second ml-4 flex items-center gap-2">
