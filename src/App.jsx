@@ -8,6 +8,9 @@ const App = () => {
   return (
     <BrowserRouter>
       <div className="background relative z-0 bg-[#282C33]">
+          <div className="fixed inset-0 -z-10">
+          <StarsCanvas />
+        </div>
         {/* <div className='bg-cover bg-no-repeat bg-center' style={{ backgroundImage: `url(${heroBg})`  }}> */}
         <div className="relative w-full h-screen overflow-hidden">
 

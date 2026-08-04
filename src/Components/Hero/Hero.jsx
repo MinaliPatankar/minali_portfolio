@@ -5,8 +5,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faGithub, faLinkedin,faYoutube } from '@fortawesome/free-brands-svg-icons'
 import { FaArtstation } from 'react-icons/fa6'
 import { Typewriter } from 'react-simple-typewriter'
-// import showcase from '../../assets/showcase.mp4';
-import asset from '../../assets/asset.png';
+
 
 
 const Hero = () => {
@@ -83,26 +82,7 @@ const Hero = () => {
             max-h-[80vh]
           "
         >
-          {/* VIDEO */}
-          {/* <div className="w-full  h-[280px] md:h-[420px] lg:h-[420px]
-                    translate-x-4 md:translate-x-20">
-            <video
-              className="w-full h-full object-contain scale-105"
-              src={showcase}
-              autoPlay
-              loop
-              muted
-              playsInline
-            />
-          </div> */}
-
-          {/* IMAGE BELOW VIDEO */}
-          {/* <img
-            src={asset}
-            alt="3D Asset"
-            className="mt-6 w-[200px] md:w-[240px] object-contain drop-shadow-[0_0_20px_rgba(185,138,205,0.4)]"
-
-          /> */}
+         
         </div>
       </div>
 
