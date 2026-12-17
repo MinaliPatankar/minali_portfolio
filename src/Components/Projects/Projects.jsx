@@ -418,6 +418,50 @@ const Projects = () => {
          
       </div>
 
+            {/* Motion Graphics Section */}
+      <div>
+        <div className='mt-12'>
+          <h2 className='lg:text-[50px] sm:text-[60px] min-[380px]:50px text-[40px] text-center text-[#B98ACDce] ubuntu m-0'>
+            Motion Graphics
+          </h2>
+        </div>
+
+        <div className='flex flex-wrap gap-24 mt-10'>
+
+          {[
+            "https://ik.imagekit.io/wsxq44qpj/Meethi_Golee.mp4",
+            "https://ik.imagekit.io/wsxq44qpj/FOX.mp4",
+            "https://ik.imagekit.io/wsxq44qpj/REPEAT.mp4",
+            "https://ik.imagekit.io/wsxq44qpj/TEA%20COFFE%20B.mp4",
+            "https://ik.imagekit.io/wsxq44qpj/snapgram.io_gy33mlioek5g.mp4",
+            "https://ik.imagekit.io/wsxq44qpj/snapgram.io_dp8dm8negzq0.mp4"
+          ].map((video, index) => (
+            <div
+              key={index}
+              className="sm:w-[320px] w-full pink-green-gradient p-[1px] rounded-2xl shadow-xl shadow-black"
+            >
+              <div className="p-5 w-full bg-[#ABB2BF] rounded-2xl">
+                <div className="img-container relative w-full h-[500px] flex items-center justify-center">
+
+                  <video
+                    src={video}
+                    className="w-full h-full rounded-xl object-contain"
+                    autoPlay
+                    loop
+                    muted
+                    playsInline
+                    onMouseEnter={(e) => (e.currentTarget.controls = true)}
+                    onMouseLeave={(e) => (e.currentTarget.controls = false)}
+                  />
+
+                </div>
+              </div>
+            </div>
+          ))}
+
+        </div>
+      </div>
+
 
 
 
